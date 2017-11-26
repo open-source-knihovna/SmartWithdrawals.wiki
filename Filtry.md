@@ -3,7 +3,7 @@ Díky filtrům lze z fondu vybírat přesně vymezené jednotek, které lze nás
 ### Parametry jednotek
 V této sekci se zadávaji parametry, které se vztahují k jednotkám. 
 
-Konkrétně jejich
+Konkrétně jejich:
 **vlastnosti:**
 * typ jednotky
 * celkový počet dostupných jednotek (dosud neodepsaných)
@@ -19,7 +19,10 @@ Náhled obrazovky
 ![parametry jednotek](https://www.koha.cz/images/smart_w_wiki/odpisy_parametry_jednotek.png)
 
 ### Historie jednotek jednotek
-**a umístění:**
+V této sekci se zadávaji parametry, které se vztahují k událostem. 
+
+Konkrétně:
+**Počet událostní za období**
 * aktuální umístění: vybere aktuální umístění jednotek, ve kterém chceme hledat kandidáty na odepsání
 
 Náhled obrazovky
