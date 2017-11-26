@@ -10,6 +10,7 @@ Pro skutečně snadnou práci lze nastavení vyhledávacích parametrů uložit,
 Plugin vytvořila společnost R-Bit Technology, s. r. o. ve spolupráci s českou komunitou Koha, za finančního přispění Ministerstva kultury České republiky.
 
 ## Rozcestník dokumentace
+* [instalace zásuvného modulu](https://github.com/open-source-knihovna/SmartWithdrawals/wiki/Instalace-z%C3%A1suvn%C3%A9ho-modulu)
 * [nastavení zásuvného modulu](https://github.com/open-source-knihovna/SmartWithdrawals/wiki/Nastaven%C3%AD-z%C3%A1suvn%C3%A9ho-modulu)
 * [předvolby](https://github.com/open-source-knihovna/SmartWithdrawals/wiki/P%C5%99edvolby)
 * [filtry](https://github.com/open-source-knihovna/SmartWithdrawals/wiki/Filtry)
