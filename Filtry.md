@@ -23,7 +23,12 @@ V této sekci se zadávaji parametry, které se vztahují k událostem.
 
 Konkrétně:
 **Počet událostní za období**
-* aktuální umístění: vybere aktuální umístění jednotek, ve kterém chceme hledat kandidáty na odepsání
+* počet výpůjček za zvolenou jednotku času
+* počet rezervací za zvolenou jednotku času
+
+**Poslední výskyt události**
+* počet výpůjček za zvolenou jednotku času
+* počet rezervací za zvolenou jednotku času
 
 Náhled obrazovky
 ![historie jednotek jednotek](https://www.koha.cz/images/smart_w_wiki/odpisy_historie_vypujcek.png)
