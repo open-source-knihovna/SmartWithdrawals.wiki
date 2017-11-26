@@ -1,5 +1,7 @@
+Díky filtrům lze z fondu vybírat přesně vymezené jednotek, které lze následně vyřadit z fondu. Lze tedy vybrat použe poškozené nebo multiplicitní jednotky od jednoho titulu, které se nepůjčují. Naopak můžete vhodným nastavením zamezit výběru drahých dokumentů.
+
 ### Parametry jednotek
-V této sekci se zadávaji parametry, které se vztahují k jednotkám.
+V této sekci se zadávaji parametry, které se vztahují k jednotkám. 
 
 Konkrétně jejich
 **vlastnosti:**
@@ -17,6 +19,8 @@ Náhled obrazovky
 ![parametry jednotek](https://www.koha.cz/images/smart_w_wiki/odpisy_parametry_jednotek.png)
 
 ### Historie jednotek jednotek
+**a umístění:**
+* aktuální umístění: vybere aktuální umístění jednotek, ve kterém chceme hledat kandidáty na odepsání
 
 Náhled obrazovky
 ![historie jednotek jednotek](https://www.koha.cz/images/smart_w_wiki/odpisy_historie_vypujcek.png)
