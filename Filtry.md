@@ -23,7 +23,7 @@ Náhled obrazovky
 V této sekci se zadávaji parametry, které se vztahují k událostem. Pokud chcete daný parametr použít, zaškrtněte checkbox v daném řádku.
 
 Konkrétně:
-**Počet událostní za období**
+**Počet událostí za období**
 * počet výpůjček za zvolenou jednotku času
 * počet rezervací za zvolenou jednotku času
 
