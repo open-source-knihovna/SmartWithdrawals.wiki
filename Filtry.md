@@ -1,0 +1,22 @@
+### Parametry jednotek
+V této sekci se zadávaji parametry, které se vztahují k jednotkám.
+
+Konkrétně jejich
+**vlastnosti:**
+* typ jednotky
+* celkový počet dostupných jednotek (dosud neodepsaných)
+* maximální nákupní ceny jednotky
+* označení jednotky jako poškozené
+
+**a umístění:**
+* aktuální umístění: vybere aktuální umístění jednotek, ve kterém chceme hledat kandidáty na odepsání
+* část fondu: sublokace v rámci oddělení
+* kód sbírky: můžeme si vybrat jestli chceme hledat nepříklad jen v beletrii nebo naučné
+
+Náhled obrazovky
+![parametry jednotek](https://www.koha.cz/images/smart_w_wiki/odpisy_parametry_jednotek.png)
+
+### Historie jednotek jednotek
+
+Náhled obrazovky# 
+![historie jednotek jednotek](https://www.koha.cz/images/smart_w_wiki/odpisy_historie_vypujcek.png)
