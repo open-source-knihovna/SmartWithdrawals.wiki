@@ -19,7 +19,7 @@ Vvybírat můžete:
 Náhled obrazovky
 ![předvolby](https://www.koha.cz/images/smart_w_wiki/odpisy_vysledky.png)
 
-Záznamy odpovídající zadání se zobrazí v prohlížečí a je ho možné stáhnout ve fomátech OpenDocument nebo CSV. Případně můžete upravit vstupní parametry a předvolbu znovu uložit.
+Záznamy odpovídající zadání se zobrazí v prohlížečí a je možné stáhnout si je jako tabulku ve fomátech OpenDocument nebo CSV. Případně můžete upravit vstupní parametry a předvolbu znovu uložit.
 
 Náhled obrazovky
 ![předvolby](https://www.koha.cz/images/smart_w_wiki/odpisy_vysledky_stazeni.png)
