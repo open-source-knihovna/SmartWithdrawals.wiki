@@ -20,3 +20,5 @@ Náhled obrazovky
 
 Náhled obrazovky
 ![historie jednotek jednotek](https://www.koha.cz/images/smart_w_wiki/odpisy_historie_vypujcek.png)
+
+Zpět na [rozcestník](https://github.com/open-source-knihovna/SmartWithdrawals/wiki)
