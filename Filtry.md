@@ -1,4 +1,4 @@
-Díky filtrům lze z fondu vybírat přesně vymezené jednotek, které lze následně vyřadit z fondu. Lze tedy vybrat použe poškozené nebo multiplicitní jednotky od jednoho titulu, které se nepůjčují. Naopak můžete vhodným nastavením zamezit výběru drahých dokumentů.
+Díky filtrům se dají vybírat přesně vymezené typy jednotek, které můžete následně vyřadit z fondu. Lze tedy vybrat např. pouze poškozené nebo multiplicitní jednotky od jednoho titulu, které se nepůjčují. Naopak můžete vhodným nastavením zamezit výběru drahých dokumentů.
 
 ### Parametry jednotek
 V této sekci se zadávaji parametry, které se vztahují k jednotkám. Pokud chcete daný parametr použít zaškrtněte checkbox v daném řádku.
