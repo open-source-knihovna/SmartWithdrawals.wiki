@@ -3,3 +3,5 @@ Jakmile vyberete parametry jednotek pro hledání kandidátů na odepsání, mů
 ![předvolby](https://www.koha.cz/images/smart_w_wiki/odpisy_predvolby.png)
 
 Set vhodně pojmenujte a můžete doplnit i krátký popis, např. k jakým druhům odepisování vhodný.
+
+Zpět na [rozcestník](https://github.com/open-source-knihovna/SmartWithdrawals/wiki)
