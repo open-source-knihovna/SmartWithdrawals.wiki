@@ -1,7 +1,7 @@
 Díky filtrům lze z fondu vybírat přesně vymezené jednotek, které lze následně vyřadit z fondu. Lze tedy vybrat použe poškozené nebo multiplicitní jednotky od jednoho titulu, které se nepůjčují. Naopak můžete vhodným nastavením zamezit výběru drahých dokumentů.
 
 ### Parametry jednotek
-V této sekci se zadávaji parametry, které se vztahují k jednotkám. 
+V této sekci se zadávaji parametry, které se vztahují k jednotkám. Pokud chcete daný parametr použít zaškrtněte checkbox v daném řádku.
 
 Konkrétně jejich:
 **vlastnosti:**
@@ -19,7 +19,7 @@ Náhled obrazovky
 ![parametry jednotek](https://www.koha.cz/images/smart_w_wiki/odpisy_parametry_jednotek.png)
 
 ### Historie jednotek jednotek
-V této sekci se zadávaji parametry, které se vztahují k událostem. 
+V této sekci se zadávaji parametry, které se vztahují k událostem. Pokud chcete daný parametr použít zaškrtněte checkbox v daném řádku.
 
 Konkrétně:
 **Počet událostní za období**
@@ -27,8 +27,9 @@ Konkrétně:
 * počet rezervací za zvolenou jednotku času
 
 **Poslední výskyt události**
-* počet výpůjček za zvolenou jednotku času
-* počet rezervací za zvolenou jednotku času
+* vypůjčeno před: vybere ty jednotky, které si někdo naposledy vypůjčil před stanovenou dobou
+* rezervováno před: vybere ty jednotky, které si někdo naposledy rezervoval před stanovenou dobou
+* naposledy spatřeno: vybere ty jednotky, jejichž průchod systém zaznamenal před stanovenou dobou
 
 Náhled obrazovky
 ![historie jednotek jednotek](https://www.koha.cz/images/smart_w_wiki/odpisy_historie_vypujcek.png)
