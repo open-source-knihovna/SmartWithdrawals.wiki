@@ -13,4 +13,4 @@ Plugin vytvořila společnost R-Bit Technology, s. r. o. ve spolupráci s česko
 * [nastavení zásuvného modulu](https://github.com/open-source-knihovna/SmartWithdrawals/wiki/Nastaven%C3%AD-z%C3%A1suvn%C3%A9ho-modulu)
 * [předvolby](https://github.com/open-source-knihovna/SmartWithdrawals/wiki/P%C5%99edvolby)
 * [filtry](https://github.com/open-source-knihovna/SmartWithdrawals/wiki/Filtry)
-* výsledky
+* [výsledky](https://github.com/open-source-knihovna/SmartWithdrawals/wiki/V%C3%BDsledky)
