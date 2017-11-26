@@ -18,7 +18,7 @@ Konkrétně jejich:
 Náhled obrazovky
 ![parametry jednotek](https://www.koha.cz/images/smart_w_wiki/odpisy_parametry_jednotek.png)
 
-### Historie jednotek jednotek
+### Historie jednotek (cirkulace&rezervace)
 V této sekci se zadávaji parametry, které se vztahují k událostem. Pokud chcete daný parametr použít zaškrtněte checkbox v daném řádku.
 
 Konkrétně:
