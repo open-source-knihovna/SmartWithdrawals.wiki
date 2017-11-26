@@ -7,7 +7,7 @@ Pro skutečně snadnou práci lze nastavení vyhledávacích parametrů uložit,
 ![logo R-Bit Technology, s.r.o.](https://github.com/open-source-knihovna/SmartWithdrawals/blob/master/SmartWithdrawals/logo.png "Logo R-Bit Technology, s.r.o.")
 ![logo MK ČR](https://github.com/open-source-knihovna/SmartWithdrawals/blob/master/SmartWithdrawals/logo_mkcr.png "Logo MK ČR")
 
-Plugin vytvořila společnost R-Bit Technology, s. r. o. ve spolupráci s českou komunitou Koha, za finančního přispění Ministerstva kultury České republiky.
+Zásuvný modul vytvořila společnost R-Bit Technology, s. r. o. ve spolupráci s českou komunitou Koha, za finančního přispění Ministerstva kultury České republiky.
 
 ## Rozcestník dokumentace
 * [instalace zásuvného modulu](https://github.com/open-source-knihovna/SmartWithdrawals/wiki/Instalace-z%C3%A1suvn%C3%A9ho-modulu)
