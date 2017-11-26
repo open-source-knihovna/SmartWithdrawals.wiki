@@ -4,7 +4,7 @@ V této sekci můžete definovat rozsah výsledků a jeho podobu.
 Číslenou hodnoou stanovíte maximální počet jednotek, které máte v úmyslu odepsat nebo přesunout.
 
 ### Výběr sloupců
-Zaškrtnutím checkboxu vyberete sloupce, které chcete zobrazit ve výsledku hledání. Výsledek se zobrazí v prohlížečí a je ho možné stáhnout ve fomátech OpenDocument nebo CSV.
+Zaškrtnutím checkboxu vyberete sloupce, které chcete zobrazit ve výsledku hledání.
 
 Vvybírat můžete:
 * čárový kód
@@ -18,5 +18,10 @@ Vvybírat můžete:
 
 Náhled obrazovky
 ![předvolby](https://www.koha.cz/images/smart_w_wiki/odpisy_vysledky.png)
+
+Záznamy odpovídající zadání se zobrazí v prohlížečí a je ho možné stáhnout ve fomátech OpenDocument nebo CSV. Případně můžete upravit vstupní parametry a předvolbu znovu uložiz.
+
+Náhled obrazovky
+![předvolby](https://www.koha.cz/images/smart_w_wiki/odpisy_vysledky_stazeni.png)
 
 Zpět na [rozcestník](https://github.com/open-source-knihovna/SmartWithdrawals/wiki)
