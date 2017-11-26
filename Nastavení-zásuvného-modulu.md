@@ -1,6 +1,6 @@
 V záložce Nastavení je nutné namapovat některé jednotkové pole, jejichž obsah je následně využíván při generování seznamů. Jde o:
 * kód sbírky (CCODE)
-* finační zdroj akvizice: je relevatnní především v regionálních sítích knihoven nebo při nákupech z různých externích zdrojů jako jsou např. granty
+* finanční zdroj akvizice: je relevatnní především v regionálních sítích knihoven nebo při nákupech z různých externích zdrojů jako jsou např. granty
 * lokace v rámci oddělení: dílčí část fondu na oddělení, umístěná v konkrétní sublokaci
 
 ![nastavení](https://www.koha.cz/images/smart_w_wiki/odpisy_nastaveni.png)
