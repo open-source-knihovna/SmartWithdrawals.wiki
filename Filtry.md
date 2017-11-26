@@ -18,5 +18,5 @@ Náhled obrazovky
 
 ### Historie jednotek jednotek
 
-Náhled obrazovky# 
+Náhled obrazovky
 ![historie jednotek jednotek](https://www.koha.cz/images/smart_w_wiki/odpisy_historie_vypujcek.png)
