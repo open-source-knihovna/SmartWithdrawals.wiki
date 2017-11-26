@@ -6,5 +6,5 @@ Pro skutečně snadnou práci lze nastavení vyhledávacích parametrů uložit,
 ## Rozcestník dokumentace
 * [nastavení zásuvného modulu](https://github.com/open-source-knihovna/SmartWithdrawals/wiki/Nastaven%C3%AD-z%C3%A1suvn%C3%A9ho-modulu)
 * [předvolby](https://github.com/open-source-knihovna/SmartWithdrawals/wiki/P%C5%99edvolby)
-* filtry
+* [filtry](https://github.com/open-source-knihovna/SmartWithdrawals/wiki/Filtry)
 * výsledky
