@@ -6,3 +6,5 @@ V záložce Nastavení je nutné namapovat některé jednotkové pole, jejichž 
 ![nastavení](https://www.koha.cz/images/smart_w_wiki/odpisy_nastaveni.png)
 
 Z roletek vyberte odpovídající hodnoty, případně nechte nevybrané. Nezapomeňte nastavení uložit kliknutím na tlačítko.
+
+Zpět na [rozcestník](https://github.com/open-source-knihovna/SmartWithdrawals/wiki)
