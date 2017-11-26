@@ -4,6 +4,7 @@ Díky filtrům lze z fondu vybírat přesně vymezené jednotek, které lze nás
 V této sekci se zadávaji parametry, které se vztahují k jednotkám. Pokud chcete daný parametr použít zaškrtněte checkbox v daném řádku.
 
 Konkrétně jejich:
+
 **vlastnosti:**
 * typ jednotky
 * celkový počet dostupných jednotek (dosud neodepsaných)
