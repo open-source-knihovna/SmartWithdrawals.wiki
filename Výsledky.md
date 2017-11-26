@@ -1,4 +1,4 @@
-V této sekci můžete definovat rozsah výsledků a jeho podobu.
+V této sekci můžete definovat rozsah výsledků a podobu výsledné tabulky.
 
 ### Omezení
 Číslenou hodnoou stanovíte maximální počet jednotek, které máte v úmyslu odepsat nebo přesunout.
